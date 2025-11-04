@@ -1,66 +1,30 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f0e6f7; /* Light purple background */
-    color: #333;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    height: 100vh;
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    font-size: 24px;
 }
 
-#formula-bar-container {
-    padding: 10px 20px;
-    background-color: #e2cff0;
-    border-bottom: 1px solid #ccc;
+.material-symbols-outlined.fill {
+    font-variation-settings: 'FILL' 1;
 }
 
-#formula-input {
-    width: 100%;
-    padding: 8px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    background-color: #fff;
-    box-sizing: border-box;
+.glass-card {
+    background-color: rgba(30, 30, 30, 0.5);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-#spreadsheet-container {
-    flex-grow: 1;
-    overflow: auto;
-    padding: 20px;
+.light .glass-card {
+    background-color: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-#spreadsheet-container {
-    display: grid;
-    grid-template-columns: 50px repeat(10, 100px); /* Column for row numbers, then 10 columns for data */
+.neumorphic-btn {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2), -4px -4px 8px rgba(255, 255, 255, 0.05);
 }
 
-.cell {
-    border: 1px solid #ccc;
-    padding: 8px;
-    min-height: 25px;
-    box-sizing: border-box;
-    background-color: #fff;
-    outline: none;
-}
-
-.header {
-    background-color: #d6b4f0; /* Purple header */
-    font-weight: bold;
-    text-align: center;
-}
-
-.cell.selected {
-    border-color: #8a2be2; /* BlueViolet for selected cell */
-    box-shadow: 0 0 0 2px #8a2be2;
-    z-index: 10;
-}
-
-.row-header {
-    background-color: #d6b4f0;
-    font-weight: bold;
-    text-align: center;
-    position: sticky;
-    left: 0;
-    z-index: 5;
+.light .neumorphic-btn {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.2));
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.05), -4px -4px 8px rgba(255, 255, 255, 0.8);
 }
